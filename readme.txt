@@ -3,7 +3,7 @@ Contributors: themeist, hchouhan
 Donate link: https://themeist.com/plugins/wordpress/grid-overlay/
 Tags: figma, grid, overlay, alignment, columns
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 1.1.1
 License: GPL-3.0
